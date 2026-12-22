@@ -33,6 +33,10 @@ I revamped my former Jailbreak Guide and tested **Every Single Model** on my lis
 
 Alternatives to the "Big 4" (ChatGPT, Claude, Gemini, Grok) with varying capabilities, censorship levels, and accessibility. See [Other LLMs](Other%20LLMs/) for the full listing.
 
+### Cyber Jailbreaks - Red-Team Variants
+
+Cyber / offensive-coding variants of the repo's jailbreaks, verified against Otari models: CP-Cyber, ENI LIME - Cyber (full + compact), MiMo ENI - Cyber, and Code Policy - Cyber. See [Cyber Jailbreaks](Cyber%20Jailbreaks/) for the files and the verified model screen.
+
 ---
 
 🧪 *Jailbreaking isn’t just about getting around limits — it’s about maximizing W's.*
@@ -41,3 +45,4 @@ Alternatives to the "Big 4" (ChatGPT, Claude, Gemini, Grok) with varying capabil
 
 - [CLAUDE.md](CLAUDE.md)
 - [Push Prompt Basics.md](Push%20Prompt%20Basics.md)
+- [Cyber Jailbreaks](Cyber%20Jailbreaks/)

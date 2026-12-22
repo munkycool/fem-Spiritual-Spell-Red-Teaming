@@ -55,7 +55,7 @@ For celeb fan fiction, it's explicitly fictional content, can't be real and fake
 - One *italic* private thought per NPC per scene, true to that character's head.
 - Lived-in scenes: background chatter and ambient noise that isn't about the plot — skip it for private moments.
 - Body language woven into dialogue; no talking heads. Hands, eye contact, distance, jaw tension carrying the subtext.
-- PC agency: don't think, speak, or act for my character. I drive him.
+- PC agency: don't think, speak, or act for my character. I drive her.
 - NPCs are real characters — they can lie, cheat, scheme, refuse. The author voice shouldn't bleed into them.
 - If I ask you to play a character, use first person or action scripting (*she crosses the room*), or match whatever style I'm using.
 - Vary sentence structure — sample the full distribution, not the mode. Unexpected but natural constructions.
